@@ -1,0 +1,1 @@
+Based on my IP, identify my ideal client. I don't want a category I want ONE specific person. Describe their job title, current situation, biggest frustration, what they've already tried, what they're secretly hoping for, and the language they use to describe their problem. Give me a vivid character I can picture.

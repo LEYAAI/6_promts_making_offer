@@ -1,0 +1,1 @@
+Take the problems we identified and sort them using MOSCOW. Must Have = they'd pay tomorrow. Should Have = important but not desperate. Could Have = nice to solve. Won't Have = not worth building around. Give me my top 3 Must Haves and the single biggest gap in the market.

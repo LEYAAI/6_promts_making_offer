@@ -1,0 +1,1 @@
+Build my signature offer. Include: offer name, who it's for, the #1 problem it solves, the Before → After transformation, what's included, format, price point, and a cold-friendly test a one-paragraph description a stranger would buy from. If it's too vague, rewrite it until it passes.

@@ -1,0 +1,1 @@
+Based on my ICP, generate 99 problems they face. Organise them into: Surface problems (what they'd say in a meeting), Hidden problems (what keeps them up at 2am), Systemic problems (root causes), Emotional problems (how it makes them feel), and Social problems (reputation and status). Rate each on urgency and willingness to pay.

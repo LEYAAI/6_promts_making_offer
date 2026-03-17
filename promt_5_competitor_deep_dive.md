@@ -1,0 +1,1 @@
+Based on my IP, ICP, and Must Have problems, map my competitive landscape as a matrix. Include direct competitors, indirect alternatives, DIY options, and the "do nothing" option. For each: what they offer, price range, biggest weakness, and my genuine advantage. Where's the white space?
